@@ -1,0 +1,7 @@
+{
+  "name": "Latifi Production ERP V2",
+  "description": "A high-performance, mobile-first ERP for textile production tracking, featuring role-based access, order management, and real-time production status monitoring.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

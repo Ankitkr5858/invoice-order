@@ -1,0 +1,14 @@
+[build]
+  command = "npm ci --no-audit --no-fund && npm run build"
+  publish = "dist"
+
+# SPA fallback (React Router-style client routing, also works for module switching)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[build.environment]
+  # Keep in sync with Vite/plugin engine requirements
+  NODE_VERSION = "20.19.0"
+
